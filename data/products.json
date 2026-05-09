@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prod_1",
+    "name": "MacBook Pro M2 Max 14-inch",
+    "price": 32500000,
+    "category": "Laptop",
+    "brand": "Apple",
+    "condition": 98,
+    "status": "Ready",
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "description": "MacBook Pro M2 Max untuk kebutuhan profesional video editing dan software development. Kondisi sangat mulus like new.",
+    "specs": "RAM 32GB, SSD 1TB, GPU 30-Core",
+    "minus": "Hanya dent halus di pojok bawah, hampir tidak terlihat",
+    "guarantee": "Garansi personal 1 bulan, Garansi Apple aktif s/d Des 2026",
+    "batteryHealth": 98,
+    "featured": true
+  },
+  {
+    "id": "prod_2",
+    "name": "iPhone 15 Pro Max 256GB Natural Titanium",
+    "price": 19800000,
+    "category": "Smartphone",
+    "brand": "Apple",
+    "condition": 99,
+    "status": "Ready",
+    "images": [
+      "https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "description": "iPhone 15 Pro Max kondisi istimewa. No minus, semua fungsi normal. Battery health masih prima.",
+    "specs": "Chip A17 Pro, Kamera 48MP, 5x Telephoto",
+    "minus": "Tidak ada minus",
+    "guarantee": "Garansi IBOX aktif s/d Jan 2027",
+    "batteryHealth": 100,
+    "featured": true
+  },
+  {
+    "id": "prod_3",
+    "name": "Sony A7 IV Body Only",
+    "price": 28000000,
+    "category": "Kamera",
+    "brand": "Sony",
+    "condition": 95,
+    "status": "Booking",
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "description": "Sony A7 IV untuk videographer dan photographer. SC masih rendah di bawah 10rb.",
+    "specs": "Sensor full-frame 33MP, 4K 60p, Real-time Eye AF",
+    "minus": "Pemakaian wajar, karet kencang",
+    "guarantee": "Garansi personal 2 minggu",
+    "batteryHealth": null,
+    "featured": false
+  },
+  {
+    "id": "prod_4",
+    "name": "ASUS ROG Zephyrus G14 2024",
+    "price": 24500000,
+    "category": "Laptop",
+    "brand": "ASUS",
+    "condition": 97,
+    "status": "Ready",
+    "images": [
+      "https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "description": "Laptop gaming paling stylish dan compact. Performa gahar untuk game AAA.",
+    "specs": "Ryzen 9, RTX 4060, OLED Display",
+    "minus": "Lecet tipis di casing belakang",
+    "guarantee": "Garansi resmi ASUS s/d 2026",
+    "batteryHealth": 95,
+    "featured": true
+  }
+]
